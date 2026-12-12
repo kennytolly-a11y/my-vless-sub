@@ -1,8 +1,8 @@
-name: Update VLESS for Gemini & YouTube
+name: Update VLESS & Bypass Proxies
 
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
           chmod +x xray
           rm xray.zip
 
-      - name: Run VLESS checker
+      - name: Run VLESS & Proxy checker
         run: python checker.py
 
       - name: Commit fresh subscription
@@ -39,6 +39,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if [ -f sub.txt ]; then
             git add sub.txt
-            git diff --staged --quiet || git commit -m "Update working VLESS nodes"
+            git diff --staged --quiet || git commit -m "Auto-update working VLESS and bypass proxies"
+            git pull --rebase origin main
             git push
           fi
