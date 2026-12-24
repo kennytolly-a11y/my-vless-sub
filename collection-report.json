@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T20:29:35.193735+00:00",
+  "generated_at_utc": "2026-12-24T01:15:06.356069+00:00",
   "classification": "candidates_only_not_connectivity_tested",
   "candidate_count": 5000,
   "schemes": {
@@ -7,26 +7,26 @@
     "https": 22,
     "hy2": 130,
     "hysteria": 12,
-    "hysteria2": 185,
+    "hysteria2": 186,
     "socks": 5,
     "ss": 329,
     "ssr": 2,
     "trojan": 132,
     "tuic": 1,
-    "vless": 3866
+    "vless": 3865
   },
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
       "status": "ok",
-      "found": 5,
-      "added": 5
+      "found": 56,
+      "added": 56
     },
     {
       "source": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
       "status": "ok",
-      "found": 227,
-      "added": 227
+      "found": 394,
+      "added": 394
     },
     {
       "source": "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt",
@@ -42,7 +42,7 @@
       "source": "https://raw.githubusercontent.com/nikita29a/FreeProxyList/main/mirror/1.txt",
       "status": "ok",
       "found": 5723,
-      "added": 4768
+      "added": 4550
     }
   ],
   "note": "GitHub Actions cannot validate reachability from the user's ISP. Use mac_tester.py locally."
