@@ -1,32 +1,32 @@
 {
-  "generated_at_utc": "2026-12-26T00:59:21.877165+00:00",
+  "generated_at_utc": "2026-12-26T09:35:50.132436+00:00",
   "classification": "candidates_only_not_connectivity_tested",
   "candidate_count": 5000,
   "schemes": {
-    "http": 578,
+    "http": 598,
     "https": 23,
-    "hy2": 120,
+    "hy2": 128,
     "hysteria": 12,
     "hysteria2": 181,
-    "socks": 3,
-    "ss": 311,
+    "socks": 4,
+    "ss": 333,
     "ssr": 1,
-    "trojan": 80,
+    "trojan": 85,
     "tuic": 1,
-    "vless": 3690
+    "vless": 3634
   },
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
       "status": "ok",
-      "found": 3,
-      "added": 3
+      "found": 25,
+      "added": 25
     },
     {
       "source": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
       "status": "ok",
-      "found": 359,
-      "added": 359
+      "found": 337,
+      "added": 337
     },
     {
       "source": "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt",
@@ -41,7 +41,7 @@
     {
       "source": "https://raw.githubusercontent.com/nikita29a/FreeProxyList/main/mirror/1.txt",
       "status": "ok",
-      "found": 6468,
+      "found": 7094,
       "added": 4638
     }
   ],
